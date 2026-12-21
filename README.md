@@ -7,5 +7,4 @@ This repository currently contains a preliminary draft of our group manuscript o
 
 In keeping with the course schedule, I’ll post both of the following before December 20, 2026:
 
-- **Final group manuscript** — Our revised analysis of the *LRP6* variant and its potential functional effects.
 - **Individual course portfolio** — Selected work from the semester showing how I applied genome analysis tools and developed my computational skills.
